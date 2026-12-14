@@ -84,15 +84,25 @@ Talent-Market-Scout/
 - Google Gemini API key
 - Adzuna API credentials
 
+
 ## Environment Configuration
 
-Create a `.env` file using the variable names defined in the backend configuration.
+The backend loads environment variables from the `.env` file located in the project root.
 
-Add your Google Gemini and Adzuna API credentials.
+Create a `.env` file in the root directory using `.env.example` as a reference.
 
-Never commit `.env` or expose API keys publicly.
+Required variables:
 
-## Installation and Setup
+- GOOGLE_API_KEY
+- ADZUNA_APP_ID
+- ADZUNA_APP_KEY
+- ADZUNA_COUNTRY
+- GEMINI_MODEL
+
+The application uses Gemini for AI-powered analysis and Adzuna for retrieving real job postings.
+
+Never commit your `.env` file or expose API credentials publicly.
+
 
 ### 1. Clone the repository
 
